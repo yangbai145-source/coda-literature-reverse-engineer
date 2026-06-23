@@ -1,4 +1,8 @@
-# Chinese Academic Literature Audit Skills
+# coda-literature-reverse-engineer
+
+A pipeline-driven AI Agent framework utilizing multi-stage structured JSON
+outputs to reverse-engineer academic literature argumentation, audit
+data-conclusion integrity, and trace PI lineages without text hallucination.
 
 This repository contains four Codex skills for Chinese-first academic
 literature auditing and single-paper analysis.
